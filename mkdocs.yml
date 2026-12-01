@@ -56,4 +56,5 @@ nav:
       - Peer Failover: disaster-recovery/peer-failover.md
   - Reference:
       - Federation Site Matrix: reference/site-matrix.md
+      - site-config.yml Schema: reference/site-config-schema.md
       - Port & IP Registry: reference/port-ip-registry.md
