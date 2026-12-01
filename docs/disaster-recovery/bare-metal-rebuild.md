@@ -23,7 +23,7 @@ Install a clean LTS Linux OS (e.g., Ubuntu 24.04 LTS), configure SSH access, and
 
 ```bash
 sudo apt update && sudo apt install -y git curl zfsutils-linux restic docker.io docker-compose-v2
-curl -s https://zerotier.com | sudo bash
+curl -s https://install.zerotier.com | sudo bash
 sudo zerotier-cli join <YOUR_ZEROTIER_NETWORK_ID>
 ```
 
