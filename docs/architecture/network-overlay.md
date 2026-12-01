@@ -16,7 +16,11 @@ graph TB
     Internet((Public Internet)) --> CF[Cloudflare Edge & Zero Trust]
     CF -- "Outbound QUIC/HTTP2 Tunnel" --> CFD[cloudflared Daemon]
     CFD --> LocalApps[Local Docker Services]
+    end
+```
 
+```mermaid
+graph TB
     subgraph Overlay_Plane [East-West ZeroTier Mesh - 10.147.17.0/24]
         SiteA[site-alpha: 10.147.17.10] <--> |"SSH / Restic SFTP / Telemetry"| SiteB[site-bravo: 10.147.17.20]
         SiteA <--> |"Health Probes"| SiteC[site-charlie: 10.147.17.30]
