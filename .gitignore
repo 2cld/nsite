@@ -1,5 +1,12 @@
+_site/
+site/
+docs/llms.txt
+docs/llms-full.txt
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
+*.pyc
 *.py[codz]
 *$py.class
 
