@@ -1,11 +1,4 @@
 ---
-title: Federation Model
-description: Peer-to-peer trust boundaries, site roles, and reciprocal support agreements between NetStack nodes.
-domain: architecture
-criticality: high
----
-
----
 title: Federation Model & Edge Node Architecture
 description: NetStack functional gateway hierarchy (ng, sg, cg, bg, dg), Edge Node topology diagram, and peer-to-peer reciprocal support model.
 domain: architecture
@@ -58,6 +51,14 @@ Gateways are ranked by **blast radius and recovery dependency order**:
 5. **Control Plane — `dg` (Document Gateway):** This knowledge base (`nsite.netstack.org`), serving both human operators and AI agents via `/llms.txt` and `/llms-full.txt`.
 
 ---
+---
+
+<! --comment block-- ->
+---
+title: Federation Model
+description: Peer-to-peer trust boundaries, site roles, and reciprocal support agreements between NetStack nodes.
+domain: architecture
+criticality: high
 ---
 
 # NetStack Federation Model
