@@ -16,7 +16,6 @@ graph TB
     Internet((Public Internet)) --> CF[Cloudflare Edge & Zero Trust]
     CF -- "Outbound QUIC/HTTP2 Tunnel" --> CFD[cloudflared Daemon]
     CFD --> LocalApps[Local Docker Services]
-    end
 ```
 
 ```mermaid
