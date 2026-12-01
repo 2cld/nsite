@@ -1,6 +1,6 @@
 site_name: NetStack Federation Pattern
 site_description: Distributed IT infrastructure architecture for reciprocal site monitoring, backup, and bare-metal recovery.
-site_url: https://github.io
+site_url: https://nsite.netstack.org
 
 theme:
   name: material
