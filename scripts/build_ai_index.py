@@ -3,7 +3,7 @@ from pathlib import Path
 import yaml
 
 DOCS_DIR = Path("docs")
-BASE_URL = "https://github.io"  # Replace with your actual GitHub Pages or custom URL
+BASE_URL = "https://nsite.netstack.org"  # Replace with your actual GitHub Pages or custom URL
 
 def parse_markdown(file_path: Path):
     text = file_path.read_text(encoding="utf-8")
