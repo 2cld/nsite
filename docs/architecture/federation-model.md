@@ -53,7 +53,7 @@ Gateways are ranked by **blast radius and recovery dependency order**:
 ---
 ---
 
-<! --comment block-- ->
+<!-- --comment block-- -->
 ---
 title: Federation Model
 description: Peer-to-peer trust boundaries, site roles, and reciprocal support agreements between NetStack nodes.
