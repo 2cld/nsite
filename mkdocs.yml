@@ -1,0 +1,59 @@
+site_name: NetStack Federation Pattern
+site_description: Distributed IT infrastructure architecture for reciprocal site monitoring, backup, and bare-metal recovery.
+site_url: https://github.io
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - tables
+  - attr_list
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Overview: index.md
+  - Architecture:
+      - Federation Model: architecture/federation-model.md
+      - Network Overlay: architecture/network-overlay.md
+      - Backup Topology: architecture/backup-topology.md
+  - Operations:
+      - Site Onboarding: operations/site-onboarding.md
+      - Monitoring & Alerting: operations/monitoring-alerting.md
+      - Backup Verification: operations/backup-verification.md
+  - Disaster Recovery:
+      - Bare-Metal Rebuild: disaster-recovery/bare-metal-rebuild.md
+      - Peer Failover: disaster-recovery/peer-failover.md
+  - Reference:
+      - Federation Site Matrix: reference/site-matrix.md
+      - Port & IP Registry: reference/port-ip-registry.md
